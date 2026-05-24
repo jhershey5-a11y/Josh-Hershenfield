@@ -5,10 +5,10 @@ import { motion } from "framer-motion";
 import BraceletPreview from "@/components/BraceletPreview";
 
 const DEMO_BRACELETS = [
-  { beadColors: ["#FF4444", "#FF8C00", "#FFD700"], stringColor: "#F5E6D3", size: "M" as const, text: "BESTIE" },
-  { beadColors: ["#48dbfb", "#9B59B6", "#FF69B4", "#F8F8F8"], stringColor: "#D7B4F3", size: "S" as const, text: "" },
-  { beadColors: ["#2ECC71", "#FFD700", "#FF4444", "#3498DB"], stringColor: "#2C2C2C", size: "L" as const, text: "LOVE" },
-  { beadColors: ["#FF6B6B", "#FFAA80", "#FFD700", "#FF69B4"], stringColor: "#DAA520", size: "M" as const, text: "" },
+  { beadColors: ["#FF4444", "#FF8C00", "#FFD700"], stringColor: "#F5E6D3", size: "M" as const, text: "BESTIE", customRequest: "" },
+  { beadColors: ["#48dbfb", "#9B59B6", "#FF69B4", "#F8F8F8"], stringColor: "#D7B4F3", size: "S" as const, text: "", customRequest: "" },
+  { beadColors: ["#2ECC71", "#FFD700", "#FF4444", "#3498DB"], stringColor: "#2C2C2C", size: "L" as const, text: "LOVE", customRequest: "" },
+  { beadColors: ["#FF6B6B", "#FFAA80", "#FFD700", "#FF69B4"], stringColor: "#DAA520", size: "M" as const, text: "", customRequest: "" },
 ];
 
 const FEATURES = [
